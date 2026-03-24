@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+header{
+    display: inline;
+}
+
+.navbar {
+    width: 100%;
+    background-color: orange;
+    padding: 10px 0;
+    font-family: Arial, sans-serif;
+    position: sticky;
+    top:0;
+}
+
+
+#About {
+    background-color: orange ; 
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.profile-content {
+    display: block;
+    align-items: center;
+    width: auto;
+}
+
+
+.profile-image img {
+    width: 300px;
+    height: auto;
+}
+
+
+.profile-text h1 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+}
+
+.profile-text p {
+    color: white;
+    font-size: 18px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.nav-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.logo1{
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: medium; ;
+    transition: 0.3s;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+}
+
+.nav-links a:hover {
+    color: black;
+}
+
+
+.section {
+    padding: 70px 10%;
+    background-color: #f39c12;
+    color: white;
+}
+
+.bg-light {
+    background-color: white;
+    color: #f39c12;
+    
+}
+
+#experience{
+    background-color: white;
+    padding: 80px;
+    color: #f39c12;
+}
+.title{
+    text-align: left;
+
+}
+
+.title1{
+    margin-bottom: 0;
+    margin-left: 50px;
+}
+
+.title2{
+    margin-bottom: 0;
+    margin-left: 50px;
+}
+
+.toga-image img{
+    width: 350px;
+    margin: 0;
+    
+}
+
+.education-line{
+    width: 1px;
+    height: 350px;
+    background-color: black;
+    margin-right: 45px;
+    margin-top: 50px;
+    
+}
+
+hr{
+    margin: 25px 0;
+    border: 1px solid black;
+}
+
+.education-countainer{
+display: flex;
+align-items: flex-start;
+justify-content: center;
+
+
+}
+.edu-item{
+    margin-right: 200px;
+    padding-top: 10px;
+    margin-bottom: 50px;
+    
+}
+
+.edu-item1{
+    margin-right: 200px;
+    padding-top: 10px;
+    margin-bottom: 30px;
+    
+}
+
+.skillku {
+    position: relative;
+    padding: 20px 0; 
+    margin-top: 3%;
+    min-height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skillku::before {
+    content: "";
+    position: absolute;
+    width: 900px;
+    height: 250px;
+    background-color: #f39c12;
+    border-radius: 20px;
+    left: 50%;
+    top: 50%; 
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+
+.skill-img {
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    top: 50%; 
+    transform: translate(-50%, -50%);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.skill-text{
+    position: relative;
+    z-index: 1;
+}
+
+.title3{
+    color: #f39c12; 
+    font-size: 40px;
+    text-align: center;
+}
+
+
+
+.skill-img img{
+    width: 520px;
+}
+
+#contact h1,p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+
+}
+
+
